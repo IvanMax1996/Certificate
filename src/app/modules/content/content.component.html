@@ -1,0 +1,56 @@
+<main [ngClass]="{'phone-color': toggleValue}">
+  <h1 class="body__title">Мои достижения</h1>
+  <div class="body-wrapper">
+    <h3 class="body-wrapper__subtitle"> Курс “Основы программирования”</h3>
+
+    <button class="body-wrapper-btn download-btn">
+      <img class="download-btn__img" src="assets/images/download.svg" alt="download-icon">
+      <span class="download-btn__text">Скачать сертификат</span>
+    </button>
+  </div>
+
+  <div class="body-wrapper-content">
+    <div class="certificate-container">
+      <h2 class="certificate-container__title">Сертификат</h2>
+      <h3 class="certificate-container__fio">Петренко Вадим</h3>
+      <p class="certificate-container__sub-fio">имя и фамилия учащегося</p>
+
+      <h4 class="certificate-container__date">21 декабря 2023</h4>
+      <p class="certificate-container__date-end">дата окончания</p>
+
+      <p class="certificate-container__teacher">Ведущий перподаватель курса</p>
+      <h4 class="certificate-container__teacher-fio">Никита Папков</h4>
+
+      <img class="certificate-container__icon" src="assets/images/quick-response.svg" alt="quick-response-icon">
+
+      <img class="certificate-container__line" src="assets/images/line.svg" alt="line">
+      <img class="certificate-container__signature" src="assets/images/signature.svg" alt="signature">
+      <img class="certificate-container__stamp" src="assets/images/stamp.png" alt="stamp">
+    </div>
+
+    <div class="info-container">
+      <img class="info-container__background" src="../../../assets/images/background-figure.svg" alt="background">
+
+      <img class="info-container__icon" src="assets/images/text.svg" alt="text-icon">
+
+      <p class="info-container__text">Успешно завершил обучение на курсе</p>
+
+      <h2 class="info-container__title">Основы программирования</h2>
+
+      <p class="info-container__text-info">
+        Курс включает: <span class="info-container__text-info-number" >6</span> модулей
+      </p>
+
+      <div class="info-container__tags tags">
+        <div class="tags__item">Знакомство с программированием</div>
+        <div class="tags__item">Циклы и работа с ними</div>
+        <div class="tags__item">Одномерные массивы</div>
+        <div class="tags__item">Работа со строками</div>
+        <div class="tags__item">Двумерные массивы</div>
+        <div class="tags__item">Закрепление материала</div>
+      </div>
+
+      <p class="info-container__year">2023 г.</p>
+    </div>
+  </div>
+</main>

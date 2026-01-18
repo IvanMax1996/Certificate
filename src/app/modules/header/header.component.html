@@ -1,0 +1,26 @@
+<header class="header-section">
+  <div class="header">
+    <div class="header-left">
+      <img src="assets/images/arrow-left.svg" alt="arrow-left-icon" />
+      <img src="assets/images/logo.svg" alt="logo" />
+    </div>
+    <div class="header-right">
+      <div class="toggle-switch">
+        <label>
+          <input type="checkbox" [(ngModel)]="switchValue" (ngModelChange)="onSwitchChange($event)">
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <img src="assets/images/users.svg" alt="users-icon" />
+      <img src="assets/images/bell.svg" alt="bell-icon" />
+
+      <div class="avatar-arrow">
+        <img src="assets/images/avatar.svg" alt="avatar-icon" />
+        <img src="assets/images/arrow-down.svg" alt="arrow-down-icon" />
+      </div>
+
+      <img src="assets/images/burger.svg" alt="burger-icon">
+    </div>
+  </div>
+</header>

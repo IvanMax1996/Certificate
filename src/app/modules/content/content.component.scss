@@ -1,0 +1,217 @@
+main {
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+  background: #F9F9F9;
+  padding: 50px 100px 0 260px;
+}
+
+.body {
+  &__title {
+    font-family: 'Montserrat 700', sans-serif;
+    font-size: 48px;
+    line-height: 150%;
+    color: #18191F;
+  }
+
+  &-wrapper {
+    display: flex;
+    justify-content: space-between;
+
+    &__subtitle {
+      font-family: 'Montserrat 400', sans-serif;
+      font-size: 26px;
+      line-height: 38px;
+      color: #18191F;
+    }
+
+    &-btn {
+      cursor: pointer;
+      display: flex;
+      column-gap: 7px;
+      background: none;
+      align-items: center;
+    }
+  }
+
+  &-wrapper-content {
+    display: flex;
+  }
+}
+
+.download-btn {
+  &__text {
+    font-family: "Inter 500", sans-serif;
+    line-height: 24px;
+    font-size: 16px;
+    color: #4C54F4;
+  }
+}
+
+.certificate-container {
+  position: relative;
+  background: white;
+  max-width: 645px;
+  width: 100%;
+  padding: 70px;
+  display: flex;
+  flex-direction: column;
+
+  &__title {
+    font-family: "Gilroy 800", sans-serif;
+    font-size: 70px;
+    line-height: 86px;
+    color: #343434;
+    padding-bottom: 118px;
+  }
+
+  &__fio {
+    font-family: "Gilroy 700", sans-serif;
+    font-size: 42px;
+    color: #343434;
+  }
+
+  &__sub-fio {
+    font-family: "Gilroy 400", sans-serif;
+    font-size: 10px;
+    color: #707070;
+    padding-bottom: 34px;
+  }
+
+  &__date {
+    font-family: "Gilroy 700", sans-serif;
+    font-size: 18px;
+    color: #343434;
+    padding-bottom: 3px;
+  }
+
+  &__date-end {
+    font-family: "Gilroy 400", sans-serif;
+    font-size: 10px;
+    color: #707070;
+    padding-bottom: 200px;
+  }
+
+  &__teacher {
+    font-family: "Gilroy 400", sans-serif;
+    font-size: 14px;
+    color: #707070;
+  }
+
+  &__teacher-fio {
+    font-family: "Gilroy 600", sans-serif;
+    font-size: 20px;
+    color: #343434;
+    padding-bottom: 30px;
+  }
+
+  &__icon {
+    width: 102px;
+  }
+
+  &__line {
+    position: absolute;
+    bottom: 207px;
+    left: 222px;
+  }
+
+  &__signature {
+    position: absolute;
+    bottom: 172px;
+    left: 280px;
+  }
+
+  &__stamp {
+    position: absolute;
+    bottom: 38px;
+    left: 300px;
+    width: 244px;
+    height: 226px;
+    transform: rotate(-24deg);
+  }
+}
+
+.info-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(180deg, #00A7FE 0%, #292FFF 100%), #282EFF;
+  padding: 90px 46px 42px;
+  max-width: 518px;
+  width: 100%;
+  z-index: 10;
+
+  &__icon {
+    display: block;
+    margin: 0 auto;
+    padding-bottom: 182px;
+  }
+
+  &__text {
+    font-family: "Gilroy 600", sans-serif;
+    font-size: 14px;
+    color: white;
+    padding-bottom: 14px;
+  }
+
+  &__title {
+    font-family: "Gilroy 600", sans-serif;
+    font-size: 38px;
+    color: white;
+    padding-bottom: 92px;
+  }
+
+  &__text-info {
+    font-family: "Gilroy 400", sans-serif;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.80);
+    padding-bottom: 10px;
+  }
+
+  &__text-info-number {
+    font-family: "Gilroy 600", sans-serif;
+    font-size: 14px;
+    color: white;
+  }
+
+  &__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px
+  }
+
+  &__year {
+    font-family: "Gilroy 300", sans-serif;
+    font-size: 18px;
+    color: white;
+    flex-grow: 1;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+  }
+
+  &__background {
+    position: absolute;
+    top: 42px;
+    left: 0;
+    z-index: -10;
+  }
+}
+.tags {
+  &__item {
+    display: flex;
+    padding: 7px 14px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 28px;
+    border: 2px solid white;
+    color: white;
+    font-family: "Gilroy 600", sans-serif;
+    font-size: 12px;
+  }
+}
+
+// Toggle phone color
+.phone-color {
+  background: red;
+}

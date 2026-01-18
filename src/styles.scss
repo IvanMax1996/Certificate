@@ -1,0 +1,84 @@
+// Reset
+
+* {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  box-sizing: border-box;
+}
+
+:focus, :active, a:focus, a:active {
+  outline: none;
+}
+
+a, a:visited, a:hover {
+  text-decoration: none;
+}
+
+ul li {
+  list-style: none;
+}
+
+h1, h2, h3 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+// Fonts
+
+@font-face {
+  font-family: "Montserrat 700";
+  src: local("Montserrat Bold");
+  src: url("app/fonts/Montserrat Bold/Montserrat Bold.ttf") format("truetype");
+  font-weight: 700;
+
+}
+
+@font-face {
+  font-family: "Montserrat 400";
+  src: local("Montserrat Regular");
+  src: url("app/fonts/Montserrat Regular/Montserrat Regular.ttf") format("truetype");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Inter 500";
+  src: local("Inter Medium");
+  src: url("app/fonts/Inter Medium/Inter Medium.ttf") format("truetype");
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Gilroy 300";
+  src: local("Gilroy Light");
+  src: url("app/fonts/Gilroy Light/Gilroy Light.ttf") format("truetype");
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: "Gilroy 400";
+  src: local("Gilroy Regular");
+  src: url("app/fonts/Gilroy Regular/Gilroy Regular.ttf") format("truetype");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Gilroy 600";
+  src: local("Gilroy Semibold");
+  src: url("app/fonts/Gilroy Semibold/Gilroy Semibold.ttf") format("truetype");
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "Gilroy 700";
+  src: local("Gilroy Bold");
+  src: url("app/fonts/Gilroy Bold/Gilroy Bold.ttf") format("truetype");
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: "Gilroy 800";
+  src: local("Gilroy Extra Bold");
+  src: url("app/fonts/Gilroy Extra Bold/Gilroy Extra Bold.ttf") format("truetype");
+  font-weight: 800;
+}
